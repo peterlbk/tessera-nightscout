@@ -1,0 +1,41 @@
+{
+  "_meta": { "name": "Français" },
+  "screen": {
+    "decimal": ",",
+    "unit_mgdl": "mg/dL",
+    "unit_mmol": "mmol/L",
+    "just_now": "À l'instant",
+    "minutes_ago": "il y a {n} min",
+    "hours_ago": "il y a {n} h",
+    "low": "Bas",
+    "high": "Haut",
+    "urgent_low": "Très bas",
+    "urgent_high": "Très haut",
+    "choose_sensor": "Choisir un capteur",
+    "no_reading": "Pas de mesure",
+    "span": "{n} h",
+    "now": "Maintenant"
+  },
+  "app": {
+    "name": "Nightscout",
+    "summary": "Votre dernière glycémie de Nightscout, sa tendance et un graphique des dernières heures.",
+    "tile_name": "Glycémie",
+    "tile_example": "6,8 mmol/L, en légère hausse",
+    "opt_hours": "Graphique",
+    "opt_hours_hint": "Jusqu'où remonte le graphique, sur une tuile de deux cases ou plus.",
+    "hours_1": "Dernière heure",
+    "hours_3": "3 dernières heures",
+    "hours_6": "6 dernières heures",
+    "opt_units": "Unité",
+    "opt_units_hint": "L'unité du capteur, telle que réglée dans Home Assistant, ou celle de votre choix.",
+    "units_sensor": "Comme le capteur",
+    "units_mgdl": "mg/dL",
+    "units_mmol": "mmol/L",
+    "opt_low": "Bas sous",
+    "opt_low_hint": "Le bas de votre plage cible, en mg/dL (70) ou en mmol/L (3,9).",
+    "opt_high": "Haut au-dessus de",
+    "opt_high_hint": "Le haut de votre plage cible, en mg/dL (180) ou en mmol/L (10).",
+    "opt_old_after": "Ancienne après",
+    "opt_old_after_hint": "Après ce nombre de minutes sans nouvelle mesure, la valeur devient grise et sa flèche disparaît."
+  }
+}

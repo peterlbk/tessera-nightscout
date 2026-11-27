@@ -2,7 +2,7 @@
 # sensor of Home Assistant's own Nightscout integration. Every field is explained in docs/MANIFEST.md of the plugins
 # repository (github.com/MaxGramser/tessera-plugins).
 id: nightscout
-version: 0.1.0
+version: 0.1.1
 # 0.2 tiles of an entity and questions to the app, 0.5 answers mapped to lists of numbers, 0.9 Tone::GOOD,
 # ui::set_fill and Font::DIGITS, 0.10 tiles in PSRAM. Nothing newer, so it builds on Tessera's released firmware.
 api: "0.10"

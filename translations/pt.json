@@ -1,0 +1,41 @@
+{
+  "_meta": { "name": "Português" },
+  "screen": {
+    "decimal": ",",
+    "unit_mgdl": "mg/dL",
+    "unit_mmol": "mmol/L",
+    "just_now": "Agora mesmo",
+    "minutes_ago": "há {n} min",
+    "hours_ago": "há {n} h",
+    "low": "Baixo",
+    "high": "Alto",
+    "urgent_low": "Muito baixo",
+    "urgent_high": "Muito alto",
+    "choose_sensor": "Escolha um sensor",
+    "no_reading": "Sem leitura",
+    "span": "{n} h",
+    "now": "Agora"
+  },
+  "app": {
+    "name": "Nightscout",
+    "summary": "A sua última glicose do Nightscout, a tendência e um gráfico das últimas horas.",
+    "tile_name": "Glicose",
+    "tile_example": "6,8 mmol/L, a subir ligeiramente",
+    "opt_hours": "Gráfico",
+    "opt_hours_hint": "Até onde vai o gráfico, num mosaico de duas células ou mais.",
+    "hours_1": "Última hora",
+    "hours_3": "Últimas 3 horas",
+    "hours_6": "Últimas 6 horas",
+    "opt_units": "Unidade",
+    "opt_units_hint": "A unidade do sensor, tal como definida no Home Assistant, ou uma à sua escolha.",
+    "units_sensor": "Como o sensor",
+    "units_mgdl": "mg/dL",
+    "units_mmol": "mmol/L",
+    "opt_low": "Baixo abaixo de",
+    "opt_low_hint": "O limite inferior do seu intervalo-alvo, em mg/dL (70) ou mmol/L (3,9).",
+    "opt_high": "Alto acima de",
+    "opt_high_hint": "O limite superior do seu intervalo-alvo, em mg/dL (180) ou mmol/L (10).",
+    "opt_old_after": "Antiga após",
+    "opt_old_after_hint": "Após estes minutos sem nova leitura, o valor fica cinzento e a seta desaparece."
+  }
+}
