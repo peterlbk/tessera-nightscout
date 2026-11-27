@@ -6,7 +6,7 @@ A glucose tile for your Tessera screen: the latest reading from your Nightscout 
 changed and how old it is. On a tile of two cells or more it also draws a chart of the last 1, 3 or 6 hours, with your
 target range as a band behind the line.
 
-The value is coloured by what it means: red when it is low or very high, amber when it is high, and the second line says
+The value is coloured by what it means: red when it is low (under 80 mg/dL or 4.4 mmol/L, unless you set another limit) or very high, amber when it is high, and the second line says
 it in words too ("Low", "High"). When no new reading came for a while (15 minutes by default) the value turns grey, the
 trend arrow goes, and the age stands out instead.
 

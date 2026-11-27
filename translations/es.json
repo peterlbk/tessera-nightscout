@@ -32,7 +32,7 @@
     "units_mgdl": "mg/dL",
     "units_mmol": "mmol/L",
     "opt_low": "Bajo por debajo de",
-    "opt_low_hint": "El límite inferior de tu rango objetivo, en mg/dL (70) o mmol/L (3,9).",
+    "opt_low_hint": "El límite inferior de tu rango objetivo, en mg/dL (80) o mmol/L (4,4).",
     "opt_high": "Alto por encima de",
     "opt_high_hint": "El límite superior de tu rango objetivo, en mg/dL (180) o mmol/L (10).",
     "opt_old_after": "Antigua después de",

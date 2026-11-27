@@ -6,7 +6,7 @@ Um mosaico de glicose para o seu ecrã Tessera: a última leitura do seu site Ni
 mudou e a idade. Num mosaico de duas células ou mais desenha também um gráfico da última 1, 3 ou 6 horas, com o seu
 intervalo-alvo como uma faixa por trás da linha.
 
-O valor ganha a cor do que significa: vermelho quando está baixo ou muito alto, laranja quando está alto, e a segunda
+O valor ganha a cor do que significa: vermelho quando está baixo (abaixo de 80 mg/dL ou 4,4 mmol/L, a não ser que escolha outro limite) ou muito alto, laranja quando está alto, e a segunda
 linha também o diz por palavras («Baixo», «Alto»). Se não chegar uma leitura nova durante algum tempo (15 minutos por
 predefinição), o valor fica cinzento, a seta desaparece e a idade destaca-se.
 

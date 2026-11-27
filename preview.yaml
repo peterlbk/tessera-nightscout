@@ -4,7 +4,7 @@ tiles:
   - tile: glucose
     name: Glucose
     entity: sensor.blood_sugar
-    options: { hours: "3", low: 3.9, high: 10 }
+    options: { hours: "3", low: 4.4, high: 10 }
     sizes: [1x1, 2x1, 1x2, 2x2, 3x2, 4x3]
   - tile: glucose
     name: Falling
@@ -24,7 +24,7 @@ states:
     state: "8.6"
     attributes: { unit_of_measurement: mmol/L, device_class: blood_glucose_concentration, delta: 4, direction: FortyFiveUp, date: "{now-2m}" }
   sensor.ns_low:
-    state: "64"
+    state: "76"
     attributes: { unit_of_measurement: mg/dL, device_class: blood_glucose_concentration, delta: -9, direction: SingleDown, date: "{now-4m}" }
   sensor.ns_old:
     state: "132"

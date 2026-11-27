@@ -6,7 +6,7 @@ Een glucosetegel voor je Tessera-scherm: de laatste meting van je Nightscout-sit
 en hoe oud ze is. Op een tegel van twee cellen of meer tekent hij ook een grafiek van het laatste 1, 3 of 6 uur, met je
 streefbereik als band achter de lijn.
 
-De waarde krijgt de kleur van wat ze betekent: rood bij laag of zeer hoog, oranje bij hoog, en de tweede regel zegt het
+De waarde krijgt de kleur van wat ze betekent: rood bij laag (onder 80 mg/dL of 4,4 mmol/L, tenzij je een andere grens kiest) of zeer hoog, oranje bij hoog, en de tweede regel zegt het
 ook in woorden ("Laag", "Hoog"). Komt er een tijd geen nieuwe meting (standaard 15 minuten), dan wordt de waarde grijs,
 verdwijnt de trendpijl en valt de leeftijd op.
 

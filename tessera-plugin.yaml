@@ -2,7 +2,7 @@
 # sensor of Home Assistant's own Nightscout integration. Every field is explained in docs/MANIFEST.md of the plugins
 # repository (github.com/MaxGramser/tessera-plugins).
 id: nightscout
-version: 0.1.1
+version: 0.1.2
 # 0.2 tiles of an entity and questions to the app, 0.5 answers mapped to lists of numbers, 0.9 Tone::GOOD,
 # ui::set_fill and Font::DIGITS, 0.10 tiles in PSRAM. Nothing newer, so it builds on Tessera's released firmware.
 api: "0.10"
@@ -62,6 +62,6 @@ tiles:
           - { value: sensor, label: units_sensor }
           - { value: mgdl, label: units_mgdl }
           - { value: mmol, label: units_mmol }
-      - { id: low, kind: number, min: 2, max: 200, step: 0.1, default: 70, label: opt_low, hint: opt_low_hint }
+      - { id: low, kind: number, min: 2, max: 200, step: 0.1, default: 80, label: opt_low, hint: opt_low_hint }
       - { id: high, kind: number, min: 5, max: 400, step: 0.1, default: 180, label: opt_high, hint: opt_high_hint }
       - { id: old_after, kind: number, min: 5, max: 240, step: 5, default: 15, unit: min, label: opt_old_after, hint: opt_old_after_hint }

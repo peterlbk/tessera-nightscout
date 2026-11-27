@@ -1,5 +1,9 @@
 # Modifications
 
+## 0.1.2 - 2026-11-27
+- La valeur devient rouge sous 80 mg/dL (4,4 mmol/L) par défaut, au lieu de 70. Une tuile placée avant peut encore
+  utiliser 70 : vérifiez **Bas sous** dans son inspecteur.
+
 ## 0.1.1 - 2026-11-27
 - La tuile et ses réglages existent aussi en français, espagnol et portugais, en plus de l'anglais et du néerlandais.
 

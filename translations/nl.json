@@ -32,7 +32,7 @@
     "units_mgdl": "mg/dL",
     "units_mmol": "mmol/L",
     "opt_low": "Laag onder",
-    "opt_low_hint": "De onderkant van je streefbereik, in mg/dL (70) of mmol/L (3,9).",
+    "opt_low_hint": "De onderkant van je streefbereik, in mg/dL (80) of mmol/L (4,4).",
     "opt_high": "Hoog boven",
     "opt_high_hint": "De bovenkant van je streefbereik, in mg/dL (180) of mmol/L (10).",
     "opt_old_after": "Oud na",

@@ -66,7 +66,7 @@ class GlucoseTile : public tessera::Tile, public HistoryListener {
     hours_ = std::max(1, std::min(6, atoi(hours)));
     const char *units = c.options["units"] | "sensor";
     units_ = strcmp(units, "mgdl") == 0 ? MGDL : strcmp(units, "mmol") == 0 ? MMOL : SENSOR;
-    low_mg_ = as_mg(c.options["low"] | 70.0f);
+    low_mg_ = as_mg(c.options["low"] | 80.0f);
     high_mg_ = as_mg(c.options["high"] | 180.0f);
     if (high_mg_ <= low_mg_) high_mg_ = low_mg_ + 10;
     old_after_ = static_cast<uint32_t>(std::max(5.0f, c.options["old_after"] | 15.0f)) * 60;
@@ -384,7 +384,7 @@ class GlucoseTile : public tessera::Tile, public HistoryListener {
   char entity_[96] = {};
   int hours_ = 3;
   Units units_ = SENSOR;
-  float low_mg_ = 70, high_mg_ = 180;
+  float low_mg_ = 80, high_mg_ = 180;
   uint32_t old_after_ = 900;
   char decimal_ = '.';
 

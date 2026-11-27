@@ -6,7 +6,7 @@ Une tuile de glycémie pour votre écran Tessera : la dernière mesure de votre 
 variation et son âge. Sur une tuile de deux cases ou plus, elle dessine aussi un graphique de la dernière heure ou des
 3 ou 6 dernières heures, avec votre plage cible en bande derrière la courbe.
 
-La valeur prend la couleur de ce qu'elle signifie : rouge quand elle est basse ou très haute, orange quand elle est
+La valeur prend la couleur de ce qu'elle signifie : rouge quand elle est basse (sous 80 mg/dL ou 4,4 mmol/L, sauf si vous choisissez une autre limite) ou très haute, orange quand elle est
 haute, et la deuxième ligne le dit aussi en mots (« Bas », « Haut »). Sans nouvelle mesure pendant un moment (15 minutes
 par défaut), la valeur devient grise, la flèche disparaît et l'âge ressort.
 

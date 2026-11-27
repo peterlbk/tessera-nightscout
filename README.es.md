@@ -6,7 +6,7 @@ Un mosaico de glucosa para tu pantalla Tessera: la última lectura de tu sitio N
 cuánto cambió y su antigüedad. En un mosaico de dos celdas o más también dibuja un gráfico de la última 1, 3 o 6 horas,
 con tu rango objetivo como una banda detrás de la línea.
 
-El valor toma el color de lo que significa: rojo cuando está bajo o muy alto, naranja cuando está alto, y la segunda
+El valor toma el color de lo que significa: rojo cuando está bajo (menos de 80 mg/dL o 4,4 mmol/L, salvo que elijas otro límite) o muy alto, naranja cuando está alto, y la segunda
 línea también lo dice con palabras («Bajo», «Alto»). Si no llega una lectura nueva durante un rato (15 minutos por
 defecto), el valor se vuelve gris, la flecha desaparece y la antigüedad destaca.
 
