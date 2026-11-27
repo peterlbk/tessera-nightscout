@@ -1,0 +1,41 @@
+{
+  "_meta": { "name": "English" },
+  "screen": {
+    "decimal": ".",
+    "unit_mgdl": "mg/dL",
+    "unit_mmol": "mmol/L",
+    "just_now": "Just now",
+    "minutes_ago": "{n} min ago",
+    "hours_ago": "{n} h ago",
+    "low": "Low",
+    "high": "High",
+    "urgent_low": "Very low",
+    "urgent_high": "Very high",
+    "choose_sensor": "Choose a sensor",
+    "no_reading": "No reading",
+    "span": "{n} h",
+    "now": "Now"
+  },
+  "app": {
+    "name": "Nightscout",
+    "summary": "Your latest glucose from Nightscout, its trend and a chart of the last hours.",
+    "tile_name": "Glucose",
+    "tile_example": "6.8 mmol/L, rising slightly",
+    "opt_hours": "Chart",
+    "opt_hours_hint": "How far back the chart goes, on a tile of two cells or more.",
+    "hours_1": "Last hour",
+    "hours_3": "Last 3 hours",
+    "hours_6": "Last 6 hours",
+    "opt_units": "Unit",
+    "opt_units_hint": "The sensor's unit, as set in Home Assistant, or one of your own.",
+    "units_sensor": "As the sensor",
+    "units_mgdl": "mg/dL",
+    "units_mmol": "mmol/L",
+    "opt_low": "Low below",
+    "opt_low_hint": "The bottom of your target range, in mg/dL (70) or mmol/L (3.9).",
+    "opt_high": "High above",
+    "opt_high_hint": "The top of your target range, in mg/dL (180) or mmol/L (10).",
+    "opt_old_after": "Old after",
+    "opt_old_after_hint": "After this many minutes without a new reading the value turns grey and its arrow goes."
+  }
+}

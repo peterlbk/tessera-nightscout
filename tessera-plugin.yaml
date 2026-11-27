@@ -1,0 +1,67 @@
+# Nightscout: the latest glucose reading of a Nightscout site, its trend and how it went over the last hours, from the
+# sensor of Home Assistant's own Nightscout integration. Every field is explained in docs/MANIFEST.md of the plugins
+# repository (github.com/MaxGramser/tessera-plugins).
+id: nightscout
+version: 0.1.0
+# 0.2 tiles of an entity and questions to the app, 0.5 answers mapped to lists of numbers, 0.9 Tone::GOOD,
+# ui::set_fill and Font::DIGITS, 0.10 tiles in PSRAM. Nothing newer, so it builds on Tessera's released firmware.
+api: "0.10"
+icon: diabetes
+maintainer: peterlbk
+license: MIT
+stage: beta
+# There is no health topic yet: a glucose sensor is closest to what the house measures.
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 12
+
+permissions:
+  # The last hours of the chosen sensor from Home Assistant's recorder: the line of the chart.
+  ha_commands: ["history/history_during_period"]
+
+answers:
+  # Home Assistant answers {"sensor.blood_sugar": [{"s": "124", "lu": 1792389600.12}, ...]}: the screen gets the
+  # values and the moments as two lists of numbers, which fit where the objects would not.
+  - command: history/history_during_period
+    fields:
+      values: { path: "[*][*].s", as: numbers }
+      times: { path: "[*][*].lu", as: numbers }
+
+tiles:
+  - id: glucose
+    name: tile_name
+    icon: diabetes
+    sizes: { min: 1x1, max: 4x3 }
+    # A dozen labels and blocks, one line, and the points of the chart, in PSRAM on a board that has it.
+    memory: 2400
+    example: tile_example
+    # The Blood Sugar sensor of Home Assistant's Nightscout integration: the only sensor with these two attributes.
+    domains: [sensor]
+    attributes: [unit_of_measurement, delta, direction, date]
+    has_attributes: [direction, delta]
+    preview:
+      value: "{state}"
+    options:
+      - id: hours
+        kind: choice
+        label: opt_hours
+        hint: opt_hours_hint
+        default: "3"
+        choices:
+          - { value: "1", label: hours_1 }
+          - { value: "3", label: hours_3 }
+          - { value: "6", label: hours_6 }
+      - id: units
+        kind: choice
+        label: opt_units
+        hint: opt_units_hint
+        default: sensor
+        choices:
+          - { value: sensor, label: units_sensor }
+          - { value: mgdl, label: units_mgdl }
+          - { value: mmol, label: units_mmol }
+      - { id: low, kind: number, min: 2, max: 200, step: 0.1, default: 70, label: opt_low, hint: opt_low_hint }
+      - { id: high, kind: number, min: 5, max: 400, step: 0.1, default: 180, label: opt_high, hint: opt_high_hint }
+      - { id: old_after, kind: number, min: 5, max: 240, step: 5, default: 15, unit: min, label: opt_old_after, hint: opt_old_after_hint }

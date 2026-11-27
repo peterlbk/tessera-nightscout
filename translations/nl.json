@@ -1,0 +1,41 @@
+{
+  "_meta": { "name": "Nederlands" },
+  "screen": {
+    "decimal": ",",
+    "unit_mgdl": "mg/dL",
+    "unit_mmol": "mmol/L",
+    "just_now": "Zojuist",
+    "minutes_ago": "{n} min geleden",
+    "hours_ago": "{n} uur geleden",
+    "low": "Laag",
+    "high": "Hoog",
+    "urgent_low": "Zeer laag",
+    "urgent_high": "Zeer hoog",
+    "choose_sensor": "Kies een sensor",
+    "no_reading": "Geen meting",
+    "span": "{n} u",
+    "now": "Nu"
+  },
+  "app": {
+    "name": "Nightscout",
+    "summary": "Je laatste glucosewaarde uit Nightscout, de trend en een grafiek van de laatste uren.",
+    "tile_name": "Glucose",
+    "tile_example": "6,8 mmol/L, licht stijgend",
+    "opt_hours": "Grafiek",
+    "opt_hours_hint": "Hoe ver de grafiek teruggaat, op een tegel van twee cellen of meer.",
+    "hours_1": "Laatste uur",
+    "hours_3": "Laatste 3 uur",
+    "hours_6": "Laatste 6 uur",
+    "opt_units": "Eenheid",
+    "opt_units_hint": "De eenheid van de sensor, zoals ingesteld in Home Assistant, of een eigen keuze.",
+    "units_sensor": "Zoals de sensor",
+    "units_mgdl": "mg/dL",
+    "units_mmol": "mmol/L",
+    "opt_low": "Laag onder",
+    "opt_low_hint": "De onderkant van je streefbereik, in mg/dL (70) of mmol/L (3,9).",
+    "opt_high": "Hoog boven",
+    "opt_high_hint": "De bovenkant van je streefbereik, in mg/dL (180) of mmol/L (10).",
+    "opt_old_after": "Oud na",
+    "opt_old_after_hint": "Na zoveel minuten zonder nieuwe meting wordt de waarde grijs en verdwijnt de pijl."
+  }
+}
